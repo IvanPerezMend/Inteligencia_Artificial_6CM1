@@ -1,0 +1,13 @@
+//crear entorno virtual 
+python -m venv venv
+
+//version de python necesario 
+python 3.12.0
+
+//instalar gymnasium 
+pip install gymnasium
+
+//instalar pygame
+pip install pygame
+
+
